@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kumavat Security System | CCTV Installation, Repair &amp; AMC</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1a33;--red:#d9252b;--green:#15803d;--bg:#f3f5f9;--card:#fff;--text:#0a1a33;--mut:#566178;--line:#e3e7ef;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141d;--card:#171e2a;--text:#eef1f7;--mut:#a3adc0;--line:#2a3344;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:15px/1.6 'DM Sans',sans-serif;background:var(--card);color:var(--text)}
+h1,h2,h3,b.n{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.25}h2{font-size:clamp(24px,3vw,32px)}
+a{color:inherit;text-decoration:none}
+.w{max-width:1232px;margin:auto;padding:0 16px}section{padding:56px 0}.alt{background:var(--bg)}
+.dark{background:#0a1a33;color:#fff;--mut:#bac4d8}
+.k{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.08em}.m{color:var(--mut)}
+.g{display:grid;gap:16px}.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));align-items:start;gap:32px}
+.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.five{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.sb{justify-content:space-between}
+.btn{display:inline-block;padding:10px 20px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--text);font:700 14px 'DM Sans',sans-serif;cursor:pointer;text-align:center}
+.red{background:var(--red);color:#fff;border-color:var(--red)}.grn{background:var(--green);color:#fff;border-color:var(--green)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ph{aspect-ratio:16/10;background:linear-gradient(135deg,#1d3557,#5b7088);border-radius:12px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+nav a{font-weight:500;font-size:14px}header{border-bottom:1px solid var(--line)}
+h1{font-size:clamp(32px,5vw,52px);margin:16px 0}
+ul{list-style:none;padding:12px 0}li::before{content:"✓ "}
+label{display:block;font-weight:700;font-size:13px}
+input,select{width:100%;padding:10px;margin-top:4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit}
+input[type=range]{padding:0;accent-color:var(--red)}
+.live{grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.live .ph{position:relative}
+.live span{position:absolute;left:6px;bottom:6px;background:#000a;color:#fff;font-size:11px;padding:0 6px;border-radius:4px}
+details{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px}summary{font-weight:700;cursor:pointer}
+.dock,#bg,#x,#shade{display:none}
+@media(max-width:760px){header .w{display:grid;grid-template-columns:1fr auto 1fr;gap:8px}
+#bg{display:block;justify-self:start;width:44px;height:40px;font-size:22px;background:none;border:1px solid var(--line);border-radius:8px;color:var(--text);cursor:pointer}
+header b.n{text-align:center}header .btn{justify-self:end;padding:8px 14px}header .btn span{display:none}
+#menu{position:fixed;top:0;left:0;bottom:0;width:min(80vw,320px);z-index:30;display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0!important;padding:16px;background:var(--card);box-shadow:4px 0 24px #0004;overflow-y:auto;transform:translateX(-105%);visibility:hidden;transition:transform .35s ease,visibility .35s}
+#menu.open{transform:none;visibility:visible}
+#menu a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:16px}
+#x{display:block;align-self:flex-end;width:44px;height:44px;font-size:22px;background:none;border:0;color:var(--text);cursor:pointer}
+#shade{display:block;position:fixed;inset:0;z-index:20;background:#0008;opacity:0;visibility:hidden;transition:.35s}
+#shade.open{opacity:1;visibility:visible}.dock{display:flex;position:fixed;bottom:0;left:0;right:0;gap:10px;padding:10px;background:var(--card);border-top:1px solid var(--line)}.dock a{flex:1}body{padding-bottom:66px}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="dark"><div class="w row sb" style="font-size:12px;padding-block:6px"><span>CCTV Installation • Repair &amp; Service • AMC Support</span><a href="tel:+918560049676">Call: 8560049676</a></div></div>
+<header><div class="w row sb" style="padding-block:12px"><button type="button" id="bg" aria-label="Menu" aria-controls="menu" aria-expanded="false">☰</button><b class="n">KUMAVAT<br><small class="k">SECURITY SYSTEM</small></b>
+<nav id="menu" class="row" style="gap:28px"><button type="button" id="x" aria-label="Menu band karein">✕</button><a href="#services">Services</a><a href="#cameras">Cameras</a><a href="#places">Places</a><a href="#packages">Packages</a><a href="#planner">Planner</a><a href="#faq">FAQ</a></nav>
+<a class="btn red" href="#quote"><span>Free </span>Quote<span> lein</span></a></div></header><div id="shade"></div>
+
+<section class="dark"><div class="w g two">
+<div><span class="k">KUMAVAT SECURITY SYSTEM</span><h1>Aapki nazar, <span style="color:#ff4a50">har waqt.</span></h1>
+<p class="m">Ghar, dukaan, office aur factory ke liye clean CCTV installation, fast repair aur mobile par live view setup.</p>
+<p class="row" style="margin:24px 0"><a class="btn red" href="tel:+918560049676">Call karein: 8560049676</a><a class="btn" href="#packages">Packages dekhein</a></p>
+<div class="row" style="gap:40px"><div><b class="n">500+</b><div class="m">Cameras Installed</div></div><div><b class="n">Same Day</b><div class="m">Site Visit &amp; Quote</div></div><div><b class="n">100%</b><div class="m">Original Brand Warranty</div></div></div></div>
+<div><div class="ph"><img src="images/hero.jpg" alt="CCTV camera" onerror="this.remove()"></div><p class="row sb" style="margin-top:12px"><span><b>Free Site Survey</b><br><span class="m">Sahi camera angle aur wiring plan ke saath</span></span><a class="btn" href="#quote">Book Visit</a></p></div>
+</div></section>
+<div class="alt"><div class="w row sb" style="padding-block:16px"><span class="m">AUTHORIZED BRANDS</span><b>Hikvision</b><b>Dahua</b><b>CP Plus</b><b>D-Link</b><b>Honeywell</b></div></div>
+
+<section id="services"><div class="w"><span class="k">SERVICES</span><h2>Hamari services</h2><p class="m">Naye camera lagwane se lekar purane system ki repair aur AMC tak, poora kaam ek jagah.</p>
+<div class="g two" style="margin-top:24px;gap:16px"><div class="card dark"><div class="ph"><img src="images/install.jpg" alt="Technician" onerror="this.remove()"></div><p class="k" style="margin-top:12px">MOST REQUESTED</p><h3>CCTV Installation</h3><p class="m">Camera, concealed wiring, DVR/NVR setup aur mobile par live view — poora kaam ek saath clean finish ke saath.</p><a href="#quote">Installation quote lein →</a></div>
+<div class="g three" id="svc"></div></div></div></section>
+
+<section id="cameras" class="alt"><div class="w g two">
+<div><span class="k">CAMERA GUIDE</span><h2>Kaunsa camera kahan?</h2><p class="m">Apni jagah ke hisaab se camera type select karein:</p><p class="row" id="tabs" style="margin:16px 0"></p>
+<div class="card"><div id="ci" style="max-width:420px;margin-bottom:12px"></div><h3 id="cn"></h3><p class="m" id="cd"></p><p><b>Best location:</b> <span id="cl"></span></p></div></div>
+<div class="card dark"><b>● LIVE VIEW • 4 CH</b><div class="g live" id="live"></div><p class="m">Demo view: Aapke phone par 4-camera live feed kuch aisa dikhta hai.</p></div></div></section>
+
+<section id="places"><div class="w"><span class="k">COVERAGE</span><h2>Kahan lagate hain</h2><div class="g five" id="pl" style="margin-top:24px"></div></div></section>
+<section id="packages" class="alt"><div class="w"><span class="k">PACKAGES</span><h2>Camera packages</h2><p class="m">Camera, DVR/NVR, Hard disk, Wire, Installation aur Mobile view setup shaamil.</p><div class="g three" id="pk" style="margin-top:24px"></div></div></section>
+
+<section><div class="w g two">
+<div><div class="card g" id="planner"><h2>Camera storage planner</h2><p class="m">Recording ke liye kitni hard disk lagegi, andaaza lagayein.</p>
+<label>Cameras: <span id="nv"></span><input type="range" id="n" min="1" max="16" value="4"></label>
+<label>Recording ke din: <span id="dv"></span><input type="range" id="d" min="1" max="60" value="15"></label>
+<label>Quality<select id="q"><option value="21.6">2 MP (Full HD)</option><option value="43.2">4 MP</option><option value="54">5 MP</option></select></label>
+<div class="card dark">Lagbhag hard disk<br><b class="n" id="tb" style="font-size:28px"></b></div></div>
+<div id="faq" style="margin-top:32px"><h2>Aksar pooche jaane waale sawaal</h2>
+<details open><summary>Kharcha kitna aayega?</summary><p class="m">Camera ki ginti, quality aur wiring par depend karta hai. Free quote ke liye WhatsApp karein.</p></details>
+<details><summary>Bina internet chalega?</summary><p class="m">Recording DVR/NVR mein bina internet ke bhi hoti hai. Bahar se mobile par live dekhne ke liye internet chahiye.</p></details>
+<details><summary>Warranty milti hai?</summary><p class="m">Haan, brand ki warranty milti hai. Avadhi product ke hisaab se hoti hai.</p></details></div></div>
+<form class="card g" id="quote"><span class="k">FAST ESTIMATE</span><h2>WhatsApp par Quote lein</h2><p class="m">Form bharein, message aapke WhatsApp par ban kar khulega.</p>
+<label>Naam<input name="Naam" placeholder="Aapka naam" required></label>
+<label>Mobile number<input name="Mobile" type="tel" pattern="[0-9]{10}" placeholder="10 ank ka number" required></label>
+<label>Area / Shehar<input name="Area" placeholder="Aapka area"></label>
+<label>Jagah<select name="Jagah"><option>Ghar</option><option>Dukaan</option><option>Society</option><option>School</option><option>Factory</option></select></label>
+<label>Kitne camera<input name="Camera" type="number" min="1" value="4"></label>
+<button class="btn grn">WhatsApp par bhejein</button></form></div></section>
+
+<footer class="dark"><div class="w row sb" style="padding-block:32px"><span><b class="n">Kumavat Security System</b> · CCTV Installation, Repair &amp; AMC</span><span>8560049676 · Brand ke naam unke apne maalikon ke hain.</span></div></footer>
+<div class="dock"><a class="btn red" href="tel:+918560049676">Call</a><a class="btn grn" href="https://wa.me/918560049676">WhatsApp</a></div>
+
+<script>
+const $=i=>document.getElementById(i),img=(f,a)=>`<div class="ph"><img src="images/${f}.jpg" alt="${a}" onerror="this.remove()"></div>`;
+$('svc').innerHTML=[['Repair & Service','Band camera, dhundhli video, power supply ya recording ki dikkat turant theek.'],['Annual Maintenance (AMC)','Samay-samay par camera safai, angle check aur hard disk health jaanch.'],['DVR / NVR Setup','Recorder configuration, hard disk upgrade aur motion recording settings.'],['Mobile par Live View','Apne phone par kahin se bhi live camera aur purani recording dekhein.'],['Intercom & Video Door Phone','Darwaze par kaun hai, andar se screen par dekh kar baat karein.'],['Biometric Access Control','Office aur factory staff ke liye fingerprint attendance aur door lock.']].map(([t,d])=>`<div class="card"><h3>${t}</h3><p class="m">${d}</p></div>`).join('');
+const C=[['Dome','Chhat par lagta hai. Ghar, office aur dukaan ke andar ke liye sabse clean aur wide-angle option.','Living Room, Shop Counter, Office'],['Bullet','Deewar par lagta hai, bahar ki nigrani ke liye.','Gate, Parking, Boundary'],['PTZ','Ghoom aur zoom kar sakta hai, bade area ke liye.','Factory, Ground, Society'],['WiFi','Kam wiring wala camera, chhoti jagah ke liye.','Ghar, Chhota Office'],['4G / Solar','SIM se chalta hai; solar model dhoop se charge hota hai.','Khet, Construction Site']];
+function cam(i){const[n,d,l]=C[i];$('cn').textContent=n+' Camera';$('cd').textContent=d;$('cl').textContent=l;$('ci').innerHTML=img(['dome','bullet','ptz','wifi','solar'][i],n+' camera');[...$('tabs').children].forEach((b,j)=>{b.className='btn'+(i==j?' red':'');b.setAttribute('aria-pressed',i==j)})}
+C.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c[0];b.onclick=()=>cam(i);$('tabs').append(b)});cam(0);
+$('live').innerHTML=['Gate','Shop','Parking','Store'].map((n,i)=>`<div class="ph"><img src="images/cam${i+1}.jpg" alt="${n}" onerror="this.remove()"><span>CAM 0${i+1} • ${n}</span></div>`).join('');
+$('pl').innerHTML=['Ghar','Dukaan','Society','School','Factory'].map(n=>`<div class="card" style="padding:8px">${img(n.toLowerCase(),n)}<h3>${n}</h3></div>`).join('');
+$('pk').innerHTML=[[2,'Chhota Set','Ghar ya chhoti dukaan ke liye','2 HD / IP Cameras','4-Ch DVR + Hard disk'],[4,'Family Set','Ghar, showroom, office ke liye','4 HD / IP Cameras (Dome + Bullet)','4-Ch DVR / NVR + Hard disk'],[8,'Bada Set','Society, school, factory ke liye','8 HD / IP Cameras','8-Ch DVR / NVR + Hard disk']].map(([n,t,s,a,b])=>`<div class="card ${n==4?'dark':''}"><span class="k">${n} CAMERAS${n==4?' • POPULAR':''}</span><h3>${t}</h3><p class="m">${s}</p><ul><li>${a}</li><li>${b}</li><li>Wire, Power Supply &amp; Fitting</li><li>Mobile Live View Setup</li></ul><a class="btn ${n==4?'red':''}" href="#quote" style="display:block" onclick="quote.Camera.value=${n}">Is set ka quote lein</a></div>`).join('');
+const quote=$('quote').elements;
+function plan(){const n=$('n').value,d=$('d').value;$('nv').textContent=n;$('dv').textContent=d+' din';$('tb').textContent=(n*d*$('q').value/1000).toFixed(2)+' TB'}
+['n','d','q'].forEach(i=>$(i).oninput=plan);plan();
+$('quote').onsubmit=e=>{e.preventDefault();const t='Namaste, mujhe CCTV quote chahiye.\n'+[...new FormData(e.target)].map(([k,v])=>k+': '+v).join('\n');location.href='https://wa.me/918560049676?text='+encodeURIComponent(t)};
+function menu(o){$('menu').classList.toggle('open',o);$('shade').classList.toggle('open',o);$('bg').setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+$('bg').onclick=()=>menu(true);
+$('x').onclick=$('shade').onclick=()=>menu(false);
+$('menu').onclick=e=>{if(e.target.tagName=='A')menu(false)};
+document.addEventListener('keydown',e=>{if(e.key=='Escape')menu(false)});
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+const q='section h1,section h2,section .k,section .card,section .ph',io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -40px'});
+document.querySelectorAll(q).forEach(el=>{if(el.parentElement.closest('.card,.ph'))return;el.style.transitionDelay=([...el.parentElement.children].indexOf(el)%5)*80+'ms';el.classList.add('rv');io.observe(el)})}
+</script>
+</body>
+</html>
